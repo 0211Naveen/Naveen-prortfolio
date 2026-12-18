@@ -391,7 +391,7 @@ b{
   font-size: 36px;
   margin-top: 100px;
 }
-
+/* 
 .project{
   display: flex;
   flex-wrap: wrap;
@@ -437,6 +437,308 @@ b{
   cursor:pointer;
   text-decoration: none;
   border-style: none;
+}
+ */
+
+
+
+/* ==============================
+   PROJECT SECTION
+================================ */
+
+.projectHeading {
+  text-align: center;
+  font-size: 38px;
+  font-weight: 500;
+  color: #431f47;
+  margin: 50px 0 35px;
+  letter-spacing: 1px;
+}
+
+.projectHeading b {
+  font-weight: 800;
+}
+
+.project {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 30px;
+  margin: 30px 5% 60px;
+}
+
+/* ==============================
+   PROJECT CARD
+================================ */
+
+.projectBox {
+  width: 350px;
+  max-width: 100%;
+  padding: 22px;
+  border: 1px solid #e4d7e7;
+  border-radius: 15px;
+  text-align: left;
+  font-size: 15px;
+  line-height: 1.7;
+  letter-spacing: 0.3px;
+
+  /* background: #ffffff; */
+  box-shadow: 0 5px 20px rgba(67, 31, 71, 0.08);
+
+  display: flex;
+  flex-direction: column;
+
+  transition: all 0.35s ease;
+}
+
+.projectBox:hover {
+  transform: translateY(-10px);
+  border-color: #431f47;
+  box-shadow: 0 12px 30px rgba(67, 31, 71, 0.18);
+}
+
+/* ==============================
+   PROJECT IMAGE
+================================ */
+
+.projectPhoto {
+  display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin: 0 0 18px;
+  transition: transform 0.4s ease;
+}
+
+.projectBox:hover .projectPhoto {
+  transform: scale(1.02);
+}
+
+/* ==============================
+   PROJECT TITLE
+================================ */
+
+.projectBox h3 {
+  font-size: 21px;
+  font-weight: 700;
+  color: #e600ff;
+  margin: 8px 0;
+  line-height: 1.4;
+}
+
+/* ==============================
+   PROJECT CATEGORY
+================================ */
+
+.projectCategory {
+  display: inline-block;
+  width: fit-content;
+  padding: 5px 13px;
+  background: #f3eaf5;
+  color: #431f47;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+/* ==============================
+   PROJECT DESCRIPTION
+================================ */
+
+.projectBox p {
+  color: #555;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 10px 0;
+}
+
+/* ==============================
+   PROJECT FEATURES
+================================ */
+
+.projectBox ul {
+  padding-left: 20px;
+  margin: 10px 0;
+}
+
+.projectBox li {
+  color: #444;
+  font-size: 14px;
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+/* ==============================
+   TECHNOLOGIES
+================================ */
+
+/* .projectTechnologies {
+  margin-top: 18px;
+  text-align: left;
+}
+
+.projectTechnologies h4 {
+  font-size: 15px;
+  color: #431f47;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.technologyTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.technologyTag {
+  display: inline-block;
+  padding: 6px 12px;
+  background: #f5eff6;
+  color: #431f47;
+  border: 1px solid #e3d4e6;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.technologyTag:hover {
+  background: #431f47;
+  color: #ffffff;
+  border-color: #431f47;
+  transform: translateY(-3px);
+} */
+
+
+
+.projectTechnologies {
+  margin-top: 20px;
+  width: 100%;
+}
+
+.projectTechnologies h4 {
+  font-size: 15px;
+  color: #ffffff;
+  margin-bottom: 15px;
+}
+
+.technologyTags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.technologyTag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 7px 14px;
+  border: 1px solid #b8c6ce;
+  border-radius: 20px;
+
+  color: #dce7ed;
+  background: rgba(255, 255, 255, 0.06);
+
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+
+  transition: all 0.3s ease;
+}
+
+.technologyTag:hover {
+  background: #431f47;
+  border-color: #431f47;
+  color: #ffffff;
+  transform: translateY(-3px);
+}
+
+
+
+/* ==============================
+   PROJECT BUTTONS
+================================ */
+
+.projectbtn {
+  font-size: 14px;
+  font-weight: 600;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  width: 44%;
+  min-height: 42px;
+  padding: 8px 12px;
+  margin: 22px 2% 0;
+
+  border-radius: 7px;
+  background: #431f47;
+  color: #ffffff;
+
+  cursor: pointer;
+  text-decoration: none;
+  border: 1px solid #431f47;
+
+  transition: all 0.3s ease;
+}
+
+.projectbtn:hover {
+  background: #ffffff;
+  color: #431f47;
+  transform: translateY(-3px);
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 768px) {
+
+  .projectHeading {
+    font-size: 32px;
+    margin: 35px 0 25px;
+  }
+
+  .project {
+    margin: 25px 4%;
+    gap: 22px;
+  }
+
+  .projectBox {
+    width: 100%;
+    max-width: 420px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .projectHeading {
+    font-size: 28px;
+  }
+
+  .projectBox {
+    padding: 17px;
+  }
+
+  .projectPhoto {
+    height: 180px;
+  }
+
+  .projectBox h2 {
+    font-size: 19px;
+  }
+
+  .projectbtn {
+    width: 45%;
+    font-size: 13px;
+  }
 }
 
 
